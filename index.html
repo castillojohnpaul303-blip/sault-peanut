@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Crunchy garlic peanuts topped with golden toasted garlic. Discover Sault Peanut and order your snack today!">
+  <title>Sault Peanut | Crunchy Goodness in Every Bite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#home"><span class="brand-mark">🥜</span><span>SAULT <b>PEANUT</b></span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#products">Products</a><a href="#contact" class="nav-cta">Order now</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shape shape-one"></div><div class="hero-shape shape-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">A LITTLE CRUNCH, A LOT OF JOY</p>
+          <h1>Good snacks.<br><span>Great moments.</span></h1>
+          <p class="hero-description">Enjoy our crunchy, savory garlic peanuts, loaded with golden toasted garlic. Perfect pang-meryenda, sharing, or whenever you crave a tasty snack.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#products">Explore our products <span>→</span></a><a class="text-link" href="#about">Get to know us</a></div>
+          <div class="hero-note"><span class="note-icon">✓</span> Made for everyday snack moments</div>
+        </div>
+        <div class="hero-art">
+          <div class="sun"></div>
+          <div class="peanut-card"><img src="garlic-peanuts.png" alt="Cooked peanuts topped with plenty of golden toasted garlic"><span>GARLIC PEANUTS<br>CRUNCHY & TASTY</span></div>
+          <div class="floating-tag tag-top">Fresh & tasty</div>
+          <div class="floating-tag tag-bottom">Snack time!</div>
+          <div class="dots">••••<br>••••<br>••••</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div class="container benefit-grid">
+        <div><span class="benefit-icon">🥜</span><p><b>Peanut goodness</b><small>A classic snack everyone loves</small></p></div>
+        
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual"><img class="about-product-image" src="garlic-peanuts.png" alt="Sault Peanut garlic peanuts served in a bowl"><span class="sticker">GARLIC<br>PEANUTS</span></div>
+        <div class="about-copy"><p class="eyebrow">OUR STORY</p><h2>A snack worth<br><span>sharing.</span></h2>
+          <p>Sault Peanut brings you delicious, crunchy peanuts with plenty of golden toasted garlic in every serving. Masarap pang-merienda, pang-share with family and friends, or anytime you want a flavorful snack.</p>
+          <p>Thank you for supporting our small business. Every order means a lot to us!</p>
+          <a class="text-link" href="#contact">Say hello to us →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="products section" id="products">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">WHAT'S ON THE MENU</p><h2>Our <span>peanut picks</span></h2><p>Find your next favorite snack.</p></div>
+        <div class="product-grid">
+          <article class="product-card"><div class="product-photo photo-one"><img src="garlic-peanuts.png" alt="Garlic peanuts with toasted garlic slices"></div><div class="product-info"><span class="product-label">CUSTOMER FAVORITE</span><h3>Garlic Peanuts</h3><p>Crunchy cooked peanuts topped with plenty of golden, toasted garlic.</p><a href="#contact" class="order-link">Order this <span>→</span></a></div></article>
+          
+        </div>
+        <p class="product-hint">Product names, available sizes, and prices can be updated to match your actual items.</p>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="container cta-inner"><div><p class="eyebrow">READY FOR A CRUNCH?</p><h2>Your next snack is<br>just a message away.</h2></div><a class="button button-light" href="#contact">Place an order <span>→</span></a></div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact-grid">
+        <div><p class="eyebrow">LET'S CONNECT</p><h2>We'd love to<br><span>hear from you.</span></h2><p>Have a question or want to order? Send us a message using the contact details below.</p>
+          <div class="contact-detail"><span>📱</span><div><small>PHONE / TEXT</small><b>09610687477</b></div></div>
+          <div class="contact-detail"><span>📘</span><div><small>FACEBOOK PAGE</small><b>John Paul Castillo</b></div></div>
+          <div class="contact-detail"><span>📍</span><div><small>LOCATION</small><b>Villasis, Satiago City</b></div></div>
+        </div>
+        <form class="contact-form" id="orderForm">
+          <h3>Send an inquiry</h3><p>Fill out the form and it will prepare a message for you.</p>
+          <label for="customerName">Your name</label><input id="customerName" required placeholder="Enter your name">
+          <label for="customerMessage">Your message / order</label><textarea id="customerMessage" required rows="4" placeholder="Hi! I'd like to order..."></textarea>
+          <button class="button button-primary" type="submit">Prepare message <span>→</span></button>
+          <small class="form-note">This form opens your email app. Add your business email in script.js to activate it.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><a class="brand" href="#home"><span class="brand-mark">🥜</span><span>SAULT <b>PEANUT</b></span></a><p>Crunchy goodness in every bite.</p><small>© <span id="year"></span> Sault Peanut. All rights reserved.</small></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
